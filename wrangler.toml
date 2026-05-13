@@ -1,0 +1,18 @@
+name = "summaraize-button"
+main = "src/worker.js"
+compatibility_date = "2026-05-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[vars]
+# Default: Google Gemini via its OpenAI-compatible endpoint (has a free tier).
+# Override per-environment or swap providers entirely (OpenAI, Groq, OpenRouter…).
+AI_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai/"
+AI_MODEL = "gemini-3.1-flash-lite"
+AI_SYSTEM_PROMPT = "You summarize customer feedback in exactly one concise sentence. Reply with only the summary itself — no preamble, no quotes, no labels."
+AI_MAX_INPUT_CHARS = "4000"
+
+# AI_API_KEY is set as a secret:  npx wrangler secret put AI_API_KEY

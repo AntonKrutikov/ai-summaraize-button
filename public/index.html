@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Customer Feedback Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Customer Feedback</h1>
+        <p class="subtitle">Internal dashboard · AI summarization demo</p>
+      </header>
+
+      <section class="feedback-list">
+        <article class="feedback-item">
+          <div class="feedback-meta">
+            <span class="author">Sarah K.</span>
+            <span class="date">May 8, 2026</span>
+            <span class="rating">★★★★★</span>
+          </div>
+          <p class="feedback-text">
+            I've been using your platform for about six months now and it's been a
+            complete game-changer for our small team. The reporting dashboard alone
+            has saved us probably 4–5 hours per week compared to the spreadsheet hell
+            we were living in before. One thing I'd love to see is bulk editing in
+            the contacts view — right now I have to click each one individually which
+            gets tedious when I'm cleaning up after an import. But honestly, even
+            with that gripe, it's the best tool we've adopted this year.
+          </p>
+          <summarize-button source=".feedback-text"></summarize-button>
+        </article>
+
+        <article class="feedback-item">
+          <div class="feedback-meta">
+            <span class="author">Marcus T.</span>
+            <span class="date">May 10, 2026</span>
+            <span class="rating">★★☆☆☆</span>
+          </div>
+          <p class="feedback-text">
+            The latest update broke our integration with the CRM. We've been on hold
+            with support for three days now and the only response I got was a
+            templated email saying they'd "look into it." Meanwhile our sales team
+            can't access lead data and we're losing deals. I understand bugs happen
+            but the support response has been genuinely terrible. Please fix this
+            ASAP.
+          </p>
+          <summarize-button source=".feedback-text"></summarize-button>
+        </article>
+
+        <article class="feedback-item">
+          <div class="feedback-meta">
+            <span class="author">Priya R.</span>
+            <span class="date">May 11, 2026</span>
+            <span class="rating">★★★★☆</span>
+          </div>
+          <p class="feedback-text">
+            Love it overall. Mobile app could use some work — the navigation feels
+            cramped on smaller screens and I keep accidentally hitting the wrong
+            tab. Also wishing for dark mode 🙏
+          </p>
+          <summarize-button source=".feedback-text"></summarize-button>
+        </article>
+
+        <article class="feedback-item">
+          <div class="feedback-meta">
+            <span class="author">David L.</span>
+            <span class="date">May 12, 2026</span>
+            <span class="rating">★★★☆☆</span>
+          </div>
+          <p class="feedback-text">
+            Pricing is steep for what you get. The core product is solid but a lot
+            of the "premium" features feel like they should just be standard.
+            Comparable tools offer the same functionality at half the price. We're
+            evaluating alternatives at our renewal in Q3 unless something changes.
+          </p>
+          <summarize-button source=".feedback-text"></summarize-button>
+        </article>
+      </section>
+    </div>
+
+    <script src="/summarize-button.js?endpoint=/summarize"></script>
+  </body>
+</html>
